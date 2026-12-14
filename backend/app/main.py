@@ -25,6 +25,7 @@ app.include_router(api_router, prefix="/api/v1")
 
 @app.get("/")
 async def root():
+    logger.info("Root endpoint accessed")
     return {
         "message": "Welcome to KnowledgeHub AI",
         "version": settings.APP_VERSION
