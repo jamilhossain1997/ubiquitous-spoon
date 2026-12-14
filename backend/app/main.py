@@ -3,6 +3,11 @@ from fastapi import FastAPI, HTTPException
 from app.core.config import settings
 from app.api.router import api_router
 from app.core.exceptions import http_exception_handler
+from app.core.logging import setup_logging, logger 
+
+setup_logging()
+logger.info("KnowledgeHub AI application starting...")
+
 
 app = FastAPI(
     title=settings.APP_NAME,
